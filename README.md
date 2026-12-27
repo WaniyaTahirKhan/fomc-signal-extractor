@@ -1,5 +1,7 @@
 # Verified market-event extraction
 
+[![tests](https://github.com/WaniyaTahirKhan/fomc-signal-extractor/actions/workflows/tests.yml/badge.svg)](https://github.com/WaniyaTahirKhan/fomc-signal-extractor/actions/workflows/tests.yml)
+
 Ask a question about Federal Reserve policy. Get back a structured signal with exact citations, or an abstention.
 It runs fully locally at no cost. A hosted model can be swapped in for comparison.
 
