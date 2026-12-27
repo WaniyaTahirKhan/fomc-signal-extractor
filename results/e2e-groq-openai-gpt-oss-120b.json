@@ -1,0 +1,5681 @@
+{
+ "groq/openai/gpt-oss-120b | date filter | model only": {
+  "threshold": null,
+  "dev": {
+   "n": 32,
+   "emitted": 22,
+   "correct": 22,
+   "wrong": 0,
+   "precision": 1.0,
+   "precision_ci": [
+    0.851,
+    1
+   ],
+   "recall": 0.88,
+   "recall_ci": [
+    0.7,
+    0.958
+   ],
+   "false_signals": 0,
+   "unanswerable": 7,
+   "ungrounded": 0,
+   "score": 0.688,
+   "p50_ms": 2585.6,
+   "p95_ms": 10847.9
+  },
+  "test": {
+   "n": 68,
+   "emitted": 55,
+   "correct": 55,
+   "wrong": 0,
+   "precision": 1.0,
+   "precision_ci": [
+    0.935,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci": [
+    0.935,
+    1.0
+   ],
+   "false_signals": 0,
+   "unanswerable": 13,
+   "ungrounded": 0,
+   "score": 0.809,
+   "p50_ms": 2185.6,
+   "p95_ms": 7825.6
+  },
+  "test_records": [
+   {
+    "id": "q002",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.77094841003418,
+    "reasons": [],
+    "ms": 4004.1603329591453,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent and anticipates that ongoing increases in the target range will be appropriate."
+      },
+      {
+       "source": 3,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.25,
+      0.5
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 0.25 to 0.50 percent."
+    }
+   },
+   {
+    "id": "q003",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.43287467956543,
+    "reasons": [],
+    "ms": 2171.099208877422,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.75,
+      1.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 0.75 to 1.0 percent."
+    }
+   },
+   {
+    "id": "q004",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.276880264282227,
+    "reasons": [],
+    "ms": 1925.456541008316,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1-1/2 to 1-3/4 percent and anticipates that ongoing increases in the target range will be appropriate."
+      },
+      {
+       "source": 1,
+       "quote": "In their assessment of the monetary policy stance necessary for achieving the Committee's maximum-employment and price-stability goals, the Committee decided to raise the target range for the federal funds rate to 1-1/2 to 1-3/4 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      1.5,
+      1.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 1\u20111/2 to 1\u20113/4 percent."
+    }
+   },
+   {
+    "id": "q005",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.297440528869629,
+    "reasons": [],
+    "ms": 3512.4974159989506,
+    "output": {
+     "evidence": [
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 2-1/4 to 2-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.25,
+      2.5
+     ],
+     "names": [],
+     "answer": "The target range for the federal funds rate was set at 2.25 to 2.5 percent."
+    }
+   },
+   {
+    "id": "q007",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.945966720581055,
+    "reasons": [],
+    "ms": 1816.665084916167,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Members agreed to raise the target range for the federal funds rate to 3-3/4 to 4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 3-3/4 to 4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate at 3\u20113/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q009",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.283355712890625,
+    "reasons": [],
+    "ms": 2156.9968750700355,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Members agreed to raise the target range for the federal funds rate to 4-1/2 to 4-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.5,
+      4.75
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 4.5 to 4.75 percent."
+    }
+   },
+   {
+    "id": "q010",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.576818466186523,
+    "reasons": [],
+    "ms": 2880.4241250036284,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 5 to 5-1/4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "All participants agreed that it was appropriate to raise the target range for the federal funds rate 25 basis points to 5 percent to 5-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0,
+      5.25
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 5\u202f% to 5.25\u202f%."
+    }
+   },
+   {
+    "id": "q011",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.681686401367188,
+    "reasons": [],
+    "ms": 1943.6377909732983,
+    "output": {
+     "evidence": [
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.25,
+      5.5
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 5-1/4 to 5-1/2 percent."
+    }
+   },
+   {
+    "id": "q014",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.779415607452393,
+    "reasons": [],
+    "ms": 2200.101500027813,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee decided to lower the target range for the federal funds rate by 25 basis points to 4-1/2 to 4-3/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4-1/2 to 4-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.5,
+      4.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 4\u2011\u00bd to 4\u2011\u00be percent."
+    }
+   },
+   {
+    "id": "q015",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.3526029586792,
+    "reasons": [],
+    "ms": 3284.273751080036,
+    "output": {
+     "evidence": [
+      {
+       "source": 3,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25,
+      4.5
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate at 4\u20111/4 to 4\u20111/2 percent."
+    }
+   },
+   {
+    "id": "q016",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.441007614135742,
+    "reasons": [],
+    "ms": 3550.0270819757134,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals and in light of the shift in the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4 to 4-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.0,
+      4.25
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 4 to 4-1/4 percent."
+    }
+   },
+   {
+    "id": "q017",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.827363967895508,
+    "reasons": [],
+    "ms": 4875.661916099489,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Consistent with the Committee's decision to lower the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances to 3.90 percent, effective October 30, 2025."
+      },
+      {
+       "source": 2,
+       "quote": "In support of its goals and in light of the shift in the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 3-3/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q018",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.081460952758789,
+    "reasons": [],
+    "ms": 2329.300459125079,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 3-1/2 to 3-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.5,
+      3.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 3-1/2 to 3-3/4 percent."
+    }
+   },
+   {
+    "id": "q019",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.052177429199219,
+    "reasons": [],
+    "ms": 15995.492875925265,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Consistent with the Committee's decision to raise the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026."
+      },
+      {
+       "source": 2,
+       "quote": "All participants supported raising the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+      },
+      {
+       "source": 4,
+       "quote": "All members agreed to raise the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The target range was set to 3\u20113/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q022",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.7333173751831055,
+    "reasons": [],
+    "ms": 2510.3108341572806,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent and anticipated that ongoing increases in the target range would be appropriate."
+      },
+      {
+       "source": 1,
+       "quote": "To support the Committee's decision to raise the target range for the federal funds rate, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.90 percent, effective May 5, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee raised the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q024",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.779021263122559,
+    "reasons": [],
+    "ms": 8413.97670796141,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Against this backdrop, all participants agreed that it was appropriate to raise the target range for the federal funds rate 25 basis points to 4-3/4 to 5 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Members agreed that the Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. In support of these goals, members agreed to raise the target range for the federal funds rate to 4-3/4 to 5 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee raised the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q025",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.778345108032227,
+    "reasons": [],
+    "ms": 3496.857792022638,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to maintain the target range for the federal funds rate at 5 to 5-1/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "almost all participants judged it appropriate or acceptable to maintain the target range for the federal funds rate at 5 to 5-1/4 percent at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Members agreed to maintain the target range for the federal funds rate at 5 to 5-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [
+      5.0,
+      5.25
+     ],
+     "names": [],
+     "answer": "The FOMC maintained the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q026",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 4.993831634521484,
+    "reasons": [],
+    "ms": 2832.6981249265373,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "All participants judged it appropriate to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "In support of these goals, the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee maintained the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q027",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.763092041015625,
+    "reasons": [],
+    "ms": 1219.2878749920055,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Members agreed to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The FOMC maintained the federal funds target range in July 2024."
+    }
+   },
+   {
+    "id": "q028",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.82620906829834,
+    "reasons": [],
+    "ms": 2653.6734589608386,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee agreed to lower the target range for the federal funds rate by 25 basis points to 4-1/4 to 4-1/2 percent."
+      },
+      {
+       "source": 2,
+       "quote": "The vast majority of participants viewed it as appropriate to lower the target range for the federal funds rate by 25 basis points to 4\u00bc to 4\u00bd percent."
+      }
+     ],
+     "answerable": true,
+     "action": "lower",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee lowered the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q029",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.631691932678223,
+    "reasons": [],
+    "ms": 2306.4532078569755,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      },
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee agreed to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The FOMC maintained the federal funds target range in May 2025."
+    }
+   },
+   {
+    "id": "q032",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 4.711498260498047,
+    "reasons": [],
+    "ms": 4212.723167031072,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point."
+    }
+   },
+   {
+    "id": "q033",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 10.104717254638672,
+    "reasons": [],
+    "ms": 2070.0055001070723,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was James Bullard, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1/2 to 3/4 percent."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: James Bullard."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "James Bullard"
+     ],
+     "answer": "James Bullard voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q034",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.911500930786133,
+    "reasons": [],
+    "ms": 1670.6782911205664,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action was Esther L. George, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1-1/4 percent to 1-1/2 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Voting against this action: Esther L. George."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Esther L. George"
+     ],
+     "answer": "Esther L. George dissented."
+    }
+   },
+   {
+    "id": "q035",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.990331649780273,
+    "reasons": [],
+    "ms": 1730.8272080263123,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was Michelle W. Bowman, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Michelle W. Bowman."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Michelle W. Bowman"
+     ],
+     "answer": "Michelle W. Bowman voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q036",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.392059326171875,
+    "reasons": [],
+    "ms": 2370.309542049654,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action: Beth M. Hammack."
+      },
+      {
+       "source": 2,
+       "quote": "President Hammack dissented because she preferred to maintain the target range for the federal funds rate at 4-1/2 to 4-3/4 percent, in light of uneven progress in returning inflation to 2 percent, the strength of the economy and the labor market, and the state of financial conditions."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Beth M. Hammack"
+     ],
+     "answer": "Beth M. Hammack dissented from the policy decision."
+    }
+   },
+   {
+    "id": "q037",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.408514022827148,
+    "reasons": [],
+    "ms": 1970.5830421298742,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was Christopher J. Waller, who supported no change for the federal funds target range but preferred to continue the current pace of decline in securities holdings."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Christopher J. Waller."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Christopher J. Waller"
+     ],
+     "answer": "Christopher J. Waller voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q038",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.36757230758667,
+    "reasons": [],
+    "ms": 1517.750918166712,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action were Michelle W. Bowman and Christopher J. Waller, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 3,
+       "quote": "Voting against this action: Michelle W. Bowman and Christopher J. Waller."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Michelle W. Bowman",
+      "Christopher J. Waller"
+     ],
+     "answer": "The dissenting Committee members were Michelle W. Bowman and Christopher J. Waller."
+    }
+   },
+   {
+    "id": "q039",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.678699493408203,
+    "reasons": [],
+    "ms": 1569.8897499823943,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action: Stephen I. Miran."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action was Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Stephen I. Miran"
+     ],
+     "answer": "Stephen I. Miran voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q041",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.957067489624023,
+    "reasons": [],
+    "ms": 1521.8380000442266,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting; and Austan D. Goolsbee and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting; and Austan D. Goolsbee and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Stephen I. Miran",
+      "Austan D. Goolsbee",
+      "Jeffrey R. Schmid"
+     ],
+     "answer": "Stephen I. Miran, Austan D. Goolsbee, and Jeffrey R. Schmid voted against the action."
+    }
+   },
+   {
+    "id": "q045",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.334976196289062,
+    "reasons": [],
+    "ms": 1592.2689168946818,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 3,
+       "quote": "Voting against this action: Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Three members voted against the decision to maintain the target range for the federal funds rate, preferring an increase of 25 basis points in the target range at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Beth M. Hammack",
+      "Neel Kashkari",
+      "Lorie K. Logan"
+     ],
+     "answer": "Beth M. Hammack, Neel Kashkari, and Lorie K. Logan voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q046",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.398219108581543,
+    "reasons": [],
+    "ms": 6073.111499892548,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Two members voted against the decision to maintain the target range for the federal funds rate, preferring an increase of 25 basis points in the target range at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Lisa D. Cook",
+      "Beth M. Hammack"
+     ],
+     "answer": "Lisa D. Cook and Beth M. Hammack dissented."
+    }
+   },
+   {
+    "id": "q047",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.566657066345215,
+    "reasons": [],
+    "ms": 1649.1920000407845,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "the Board voted unanimously to establish the interest rate paid on reserve balances at 0.15 percent, effective July 29, 2021."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.15
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 0.15 percent."
+    }
+   },
+   {
+    "id": "q048",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.106529235839844,
+    "reasons": [],
+    "ms": 1794.408124871552,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.40 percent, effective March 17, 2022."
+      },
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.4 percent, effective March 17, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate paid on reserve balances at 0.40 percent."
+    }
+   },
+   {
+    "id": "q049",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.994039535522461,
+    "reasons": [],
+    "ms": 3044.077833998017,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 2.4 percent, effective July 28, 2022."
+      },
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 2.4 percent, effective July 28, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 2.4 percent."
+    }
+   },
+   {
+    "id": "q050",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.899911403656006,
+    "reasons": [],
+    "ms": 2066.605416010134,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.65 percent, effective February 2, 2023."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.65
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.65 percent."
+    }
+   },
+   {
+    "id": "q051",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.142786026000977,
+    "reasons": [],
+    "ms": 2832.1320000104606,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to maintain the interest rate paid on reserve balances at 5.4 percent, effective September 21, 2023."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 5.4 percent."
+    }
+   },
+   {
+    "id": "q052",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.034219741821289,
+    "reasons": [],
+    "ms": 2028.409373946488,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances to 4.9 percent, effective September 19, 2024."
+      },
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances at 4.9 percent, effective September 19, 2024."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.9
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.9 percent."
+    }
+   },
+   {
+    "id": "q056",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.026421546936035,
+    "reasons": [],
+    "ms": 1653.2619998324662,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.15 percent, effective December 10, 2026."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.15
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.15 percent."
+    }
+   },
+   {
+    "id": "q058",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.726619720458984,
+    "reasons": [],
+    "ms": 1683.5983330383897,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 5.05 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 4,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 5.05 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.05
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 5.05 percent."
+    }
+   },
+   {
+    "id": "q059",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.588661193847656,
+    "reasons": [],
+    "ms": 1948.4919580863789,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 2,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 4,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 4.25 percent."
+    }
+   },
+   {
+    "id": "q061",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.726639747619629,
+    "reasons": [],
+    "ms": 1407.9492909368128,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 3.75 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 3.75 percent."
+    }
+   },
+   {
+    "id": "q062",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.167236328125,
+    "reasons": [],
+    "ms": 2390.3486679773778,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 3/4 percentage point increase in the primary credit rate to 1.75 percent, effective June 16, 2022."
+      },
+      {
+       "source": 3,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to approve a 3/4 percentage point increase in the primary credit rate to 1.75 percent, effective June 16, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      1.75
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 1.75 percent."
+    }
+   },
+   {
+    "id": "q063",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.655472755432129,
+    "reasons": [],
+    "ms": 1254.0139991324395,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 5 percent, effective March 23, 2023."
+      },
+      {
+       "source": 2,
+       "quote": "The vote also encompassed approval by the Board of Governors of the establishment of a 5 percent primary credit rate by the remaining Federal Reserve Banks, effective on the later of March 23, 2023, or the date such Reserve Banks inform the Secretary of the Board of such a request."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 5 percent."
+    }
+   },
+   {
+    "id": "q066",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.67301082611084,
+    "reasons": [],
+    "ms": 2424.1114580072463,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.25 percent, effective December 10, 2026."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 4.25 percent."
+    }
+   },
+   {
+    "id": "q069",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.488336563110352,
+    "reasons": [],
+    "ms": 2567.2744158655405,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In May, the 12-month change in the CPI was 8.6 percent, while core CPI inflation was 6.0 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      8.6
+     ],
+     "names": [],
+     "answer": "The 12-month change in the CPI in May was 8.6 percent."
+    }
+   },
+   {
+    "id": "q071",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.784564018249512,
+    "reasons": [],
+    "ms": 10683.140084031038,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In August, the 12-month change in the consumer price index (CPI) was 8.3 percent, while core CPI inflation was 6.3 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      6.3
+     ],
+     "names": [],
+     "answer": "Core CPI inflation was 6.3 percent in August."
+    }
+   },
+   {
+    "id": "q072",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.056833267211914,
+    "reasons": [],
+    "ms": 3373.874207958579,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The trimmed mean measure of 12-month PCE price inflation constructed by the Federal Reserve Bank of Dallas was 4.6 percent in January."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.6
+     ],
+     "names": [],
+     "answer": "The Dallas Fed trimmed mean measure of 12-month PCE inflation was 4.6 percent in January."
+    }
+   },
+   {
+    "id": "q073",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.1366801261901855,
+    "reasons": [],
+    "ms": 14730.467583984137,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Total PCE price inflation was 3.8 percent over the 12 months ending in May, and core PCE price inflation, which excludes changes in energy prices and many consumer food prices, was 4.6 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.8
+     ],
+     "names": [],
+     "answer": "Total PCE price inflation was 3.8 percent over the 12 months ending in May."
+    }
+   },
+   {
+    "id": "q074",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.145673751831055,
+    "reasons": [],
+    "ms": 1831.7519159754738,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The unemployment rate remained at 3.7 percent in December, the same as its third-quarter average."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.7
+     ],
+     "names": [],
+     "answer": "The unemployment rate was 3.7 percent in December."
+    }
+   },
+   {
+    "id": "q075",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.423115730285645,
+    "reasons": [],
+    "ms": 1140.2912499615923,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "On a 12-month basis, total PCE price inflation was 2.5 percent in July, and core PCE price inflation\u2014which excludes changes in energy prices and many consumer food prices\u2014was 2.6 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.6
+     ],
+     "names": [],
+     "answer": "Core PCE price inflation in July was 2.6 percent."
+    }
+   },
+   {
+    "id": "q076",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.628093719482422,
+    "reasons": [],
+    "ms": 1807.483876007609,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Almost all members agreed to reducing the Committee's securities holdings at a slower pace, with the monthly redemption cap on Treasury securities reduced from $25 billion to $5 billion and the monthly redemption cap on agency debt and agency mortgage-backed securities maintained at $35 billion."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0
+     ],
+     "names": [],
+     "answer": "The monthly redemption cap on Treasury securities was reduced to $5\u202fbillion."
+    }
+   },
+   {
+    "id": "q077",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.01853084564209,
+    "reasons": [],
+    "ms": 2854.3666668701917,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The unemployment rate was 4.1 percent in June, down 0.1 percentage point from May."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.1
+     ],
+     "names": [],
+     "answer": "The unemployment rate was 4.1 percent in June."
+    }
+   },
+   {
+    "id": "q078",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.700445652008057,
+    "reasons": [],
+    "ms": 1694.8404170107096,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In December, the 12-month change in the CPI was 2.7 percent and core CPI inflation was 2.6 percent; both were below their year-earlier rates."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.7
+     ],
+     "names": [],
+     "answer": "The 12-month change in the CPI in December was 2.7 percent."
+    }
+   },
+   {
+    "id": "q079",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.452384948730469,
+    "reasons": [],
+    "ms": 1563.0543329752982,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Based on data from the consumer and producer price indexes, the staff estimated that total PCE price inflation rose to 3.5 percent in March, boosted by a sharp increase in energy prices; March core PCE price inflation was estimated to be 3.2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.5
+     ],
+     "names": [],
+     "answer": "The staff estimated total PCE price inflation was 3.5 percent in March."
+    }
+   },
+   {
+    "id": "q082",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.02204091288149357,
+    "output": null
+   },
+   {
+    "id": "q083",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.01870805863291025,
+    "output": null
+   },
+   {
+    "id": "q085",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.01691700890660286,
+    "output": null
+   },
+   {
+    "id": "q086",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.015459023416042328,
+    "output": null
+   },
+   {
+    "id": "q087",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.954436302185059,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 4599.021625006571,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "The sources do not indicate any Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q088",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.89468002319336,
+    "reasons": [
+     "empty_signal"
+    ],
+    "ms": 2663.327374844812,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action: None."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "No Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q090",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.035131454467773,
+    "reasons": [
+     "empty_signal"
+    ],
+    "ms": 6732.970166020095,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action: None."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "No Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q092",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -1.848353385925293,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 1077.959040994756,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q093",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -5.073596477508545,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 2764.265998848714,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q095",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 2.324262857437134,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3130.009709042497,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q096",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 1.6982834339141846,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3091.1132080946118,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "The minutes do not state the price of gold per ounce."
+    }
+   },
+   {
+    "id": "q099",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 2.9973678588867188,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3242.782499990426,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q100",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 3.1673548221588135,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 2006.9934170460328,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   }
+  ]
+ },
+ "groq/openai/gpt-oss-120b | date filter | verified": {
+  "threshold": null,
+  "dev": {
+   "n": 32,
+   "emitted": 22,
+   "correct": 22,
+   "wrong": 0,
+   "precision": 1.0,
+   "precision_ci": [
+    0.851,
+    1
+   ],
+   "recall": 0.88,
+   "recall_ci": [
+    0.7,
+    0.958
+   ],
+   "false_signals": 0,
+   "unanswerable": 7,
+   "ungrounded": 0,
+   "score": 0.688,
+   "p50_ms": 2585.6,
+   "p95_ms": 10847.9
+  },
+  "test": {
+   "n": 68,
+   "emitted": 55,
+   "correct": 55,
+   "wrong": 0,
+   "precision": 1.0,
+   "precision_ci": [
+    0.935,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci": [
+    0.935,
+    1.0
+   ],
+   "false_signals": 0,
+   "unanswerable": 13,
+   "ungrounded": 0,
+   "score": 0.809,
+   "p50_ms": 2185.6,
+   "p95_ms": 7825.6
+  },
+  "test_records": [
+   {
+    "id": "q002",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.77094841003418,
+    "reasons": [],
+    "ms": 4004.1603329591453,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent and anticipates that ongoing increases in the target range will be appropriate."
+      },
+      {
+       "source": 3,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.25,
+      0.5
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 0.25 to 0.50 percent."
+    }
+   },
+   {
+    "id": "q003",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.43287467956543,
+    "reasons": [],
+    "ms": 2171.099208877422,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.75,
+      1.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 0.75 to 1.0 percent."
+    }
+   },
+   {
+    "id": "q004",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.276880264282227,
+    "reasons": [],
+    "ms": 1925.456541008316,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1-1/2 to 1-3/4 percent and anticipates that ongoing increases in the target range will be appropriate."
+      },
+      {
+       "source": 1,
+       "quote": "In their assessment of the monetary policy stance necessary for achieving the Committee's maximum-employment and price-stability goals, the Committee decided to raise the target range for the federal funds rate to 1-1/2 to 1-3/4 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      1.5,
+      1.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 1\u20111/2 to 1\u20113/4 percent."
+    }
+   },
+   {
+    "id": "q005",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.297440528869629,
+    "reasons": [],
+    "ms": 3512.4974159989506,
+    "output": {
+     "evidence": [
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 2-1/4 to 2-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.25,
+      2.5
+     ],
+     "names": [],
+     "answer": "The target range for the federal funds rate was set at 2.25 to 2.5 percent."
+    }
+   },
+   {
+    "id": "q007",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.945966720581055,
+    "reasons": [],
+    "ms": 1816.665084916167,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Members agreed to raise the target range for the federal funds rate to 3-3/4 to 4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 3-3/4 to 4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate at 3\u20113/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q009",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.283355712890625,
+    "reasons": [],
+    "ms": 2156.9968750700355,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Members agreed to raise the target range for the federal funds rate to 4-1/2 to 4-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.5,
+      4.75
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 4.5 to 4.75 percent."
+    }
+   },
+   {
+    "id": "q010",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.576818466186523,
+    "reasons": [],
+    "ms": 2880.4241250036284,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 5 to 5-1/4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "All participants agreed that it was appropriate to raise the target range for the federal funds rate 25 basis points to 5 percent to 5-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0,
+      5.25
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 5\u202f% to 5.25\u202f%."
+    }
+   },
+   {
+    "id": "q011",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.681686401367188,
+    "reasons": [],
+    "ms": 1943.6377909732983,
+    "output": {
+     "evidence": [
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.25,
+      5.5
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 5-1/4 to 5-1/2 percent."
+    }
+   },
+   {
+    "id": "q014",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.779415607452393,
+    "reasons": [],
+    "ms": 2200.101500027813,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee decided to lower the target range for the federal funds rate by 25 basis points to 4-1/2 to 4-3/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4-1/2 to 4-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.5,
+      4.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 4\u2011\u00bd to 4\u2011\u00be percent."
+    }
+   },
+   {
+    "id": "q015",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.3526029586792,
+    "reasons": [],
+    "ms": 3284.273751080036,
+    "output": {
+     "evidence": [
+      {
+       "source": 3,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25,
+      4.5
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate at 4\u20111/4 to 4\u20111/2 percent."
+    }
+   },
+   {
+    "id": "q016",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.441007614135742,
+    "reasons": [],
+    "ms": 3550.0270819757134,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals and in light of the shift in the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4 to 4-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.0,
+      4.25
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 4 to 4-1/4 percent."
+    }
+   },
+   {
+    "id": "q017",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.827363967895508,
+    "reasons": [],
+    "ms": 4875.661916099489,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Consistent with the Committee's decision to lower the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances to 3.90 percent, effective October 30, 2025."
+      },
+      {
+       "source": 2,
+       "quote": "In support of its goals and in light of the shift in the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 3-3/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q018",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.081460952758789,
+    "reasons": [],
+    "ms": 2329.300459125079,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 3-1/2 to 3-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.5,
+      3.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 3-1/2 to 3-3/4 percent."
+    }
+   },
+   {
+    "id": "q019",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.052177429199219,
+    "reasons": [],
+    "ms": 15995.492875925265,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Consistent with the Committee's decision to raise the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026."
+      },
+      {
+       "source": 2,
+       "quote": "All participants supported raising the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+      },
+      {
+       "source": 4,
+       "quote": "All members agreed to raise the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The target range was set to 3\u20113/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q022",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.7333173751831055,
+    "reasons": [],
+    "ms": 2510.3108341572806,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent and anticipated that ongoing increases in the target range would be appropriate."
+      },
+      {
+       "source": 1,
+       "quote": "To support the Committee's decision to raise the target range for the federal funds rate, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.90 percent, effective May 5, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee raised the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q024",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.779021263122559,
+    "reasons": [],
+    "ms": 8413.97670796141,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Against this backdrop, all participants agreed that it was appropriate to raise the target range for the federal funds rate 25 basis points to 4-3/4 to 5 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Members agreed that the Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. In support of these goals, members agreed to raise the target range for the federal funds rate to 4-3/4 to 5 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee raised the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q025",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.778345108032227,
+    "reasons": [],
+    "ms": 3496.857792022638,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to maintain the target range for the federal funds rate at 5 to 5-1/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "almost all participants judged it appropriate or acceptable to maintain the target range for the federal funds rate at 5 to 5-1/4 percent at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Members agreed to maintain the target range for the federal funds rate at 5 to 5-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [
+      5.0,
+      5.25
+     ],
+     "names": [],
+     "answer": "The FOMC maintained the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q026",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 4.993831634521484,
+    "reasons": [],
+    "ms": 2832.6981249265373,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "All participants judged it appropriate to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "In support of these goals, the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee maintained the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q027",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.763092041015625,
+    "reasons": [],
+    "ms": 1219.2878749920055,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Members agreed to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The FOMC maintained the federal funds target range in July 2024."
+    }
+   },
+   {
+    "id": "q028",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.82620906829834,
+    "reasons": [],
+    "ms": 2653.6734589608386,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee agreed to lower the target range for the federal funds rate by 25 basis points to 4-1/4 to 4-1/2 percent."
+      },
+      {
+       "source": 2,
+       "quote": "The vast majority of participants viewed it as appropriate to lower the target range for the federal funds rate by 25 basis points to 4\u00bc to 4\u00bd percent."
+      }
+     ],
+     "answerable": true,
+     "action": "lower",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee lowered the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q029",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.631691932678223,
+    "reasons": [],
+    "ms": 2306.4532078569755,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      },
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee agreed to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The FOMC maintained the federal funds target range in May 2025."
+    }
+   },
+   {
+    "id": "q032",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 4.711498260498047,
+    "reasons": [],
+    "ms": 4212.723167031072,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point."
+    }
+   },
+   {
+    "id": "q033",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 10.104717254638672,
+    "reasons": [],
+    "ms": 2070.0055001070723,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was James Bullard, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1/2 to 3/4 percent."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: James Bullard."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "James Bullard"
+     ],
+     "answer": "James Bullard voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q034",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.911500930786133,
+    "reasons": [],
+    "ms": 1670.6782911205664,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action was Esther L. George, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1-1/4 percent to 1-1/2 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Voting against this action: Esther L. George."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Esther L. George"
+     ],
+     "answer": "Esther L. George dissented."
+    }
+   },
+   {
+    "id": "q035",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.990331649780273,
+    "reasons": [],
+    "ms": 1730.8272080263123,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was Michelle W. Bowman, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Michelle W. Bowman."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Michelle W. Bowman"
+     ],
+     "answer": "Michelle W. Bowman voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q036",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.392059326171875,
+    "reasons": [],
+    "ms": 2370.309542049654,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action: Beth M. Hammack."
+      },
+      {
+       "source": 2,
+       "quote": "President Hammack dissented because she preferred to maintain the target range for the federal funds rate at 4-1/2 to 4-3/4 percent, in light of uneven progress in returning inflation to 2 percent, the strength of the economy and the labor market, and the state of financial conditions."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Beth M. Hammack"
+     ],
+     "answer": "Beth M. Hammack dissented from the policy decision."
+    }
+   },
+   {
+    "id": "q037",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.408514022827148,
+    "reasons": [],
+    "ms": 1970.5830421298742,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was Christopher J. Waller, who supported no change for the federal funds target range but preferred to continue the current pace of decline in securities holdings."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Christopher J. Waller."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Christopher J. Waller"
+     ],
+     "answer": "Christopher J. Waller voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q038",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.36757230758667,
+    "reasons": [],
+    "ms": 1517.750918166712,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action were Michelle W. Bowman and Christopher J. Waller, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 3,
+       "quote": "Voting against this action: Michelle W. Bowman and Christopher J. Waller."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Michelle W. Bowman",
+      "Christopher J. Waller"
+     ],
+     "answer": "The dissenting Committee members were Michelle W. Bowman and Christopher J. Waller."
+    }
+   },
+   {
+    "id": "q039",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.678699493408203,
+    "reasons": [],
+    "ms": 1569.8897499823943,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action: Stephen I. Miran."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action was Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Stephen I. Miran"
+     ],
+     "answer": "Stephen I. Miran voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q041",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.957067489624023,
+    "reasons": [],
+    "ms": 1521.8380000442266,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting; and Austan D. Goolsbee and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting; and Austan D. Goolsbee and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Stephen I. Miran",
+      "Austan D. Goolsbee",
+      "Jeffrey R. Schmid"
+     ],
+     "answer": "Stephen I. Miran, Austan D. Goolsbee, and Jeffrey R. Schmid voted against the action."
+    }
+   },
+   {
+    "id": "q045",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.334976196289062,
+    "reasons": [],
+    "ms": 1592.2689168946818,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 3,
+       "quote": "Voting against this action: Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Three members voted against the decision to maintain the target range for the federal funds rate, preferring an increase of 25 basis points in the target range at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Beth M. Hammack",
+      "Neel Kashkari",
+      "Lorie K. Logan"
+     ],
+     "answer": "Beth M. Hammack, Neel Kashkari, and Lorie K. Logan voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q046",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.398219108581543,
+    "reasons": [],
+    "ms": 6073.111499892548,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Two members voted against the decision to maintain the target range for the federal funds rate, preferring an increase of 25 basis points in the target range at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Lisa D. Cook",
+      "Beth M. Hammack"
+     ],
+     "answer": "Lisa D. Cook and Beth M. Hammack dissented."
+    }
+   },
+   {
+    "id": "q047",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.566657066345215,
+    "reasons": [],
+    "ms": 1649.1920000407845,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "the Board voted unanimously to establish the interest rate paid on reserve balances at 0.15 percent, effective July 29, 2021."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.15
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 0.15 percent."
+    }
+   },
+   {
+    "id": "q048",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.106529235839844,
+    "reasons": [],
+    "ms": 1794.408124871552,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.40 percent, effective March 17, 2022."
+      },
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.4 percent, effective March 17, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate paid on reserve balances at 0.40 percent."
+    }
+   },
+   {
+    "id": "q049",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.994039535522461,
+    "reasons": [],
+    "ms": 3044.077833998017,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 2.4 percent, effective July 28, 2022."
+      },
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 2.4 percent, effective July 28, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 2.4 percent."
+    }
+   },
+   {
+    "id": "q050",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.899911403656006,
+    "reasons": [],
+    "ms": 2066.605416010134,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.65 percent, effective February 2, 2023."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.65
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.65 percent."
+    }
+   },
+   {
+    "id": "q051",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.142786026000977,
+    "reasons": [],
+    "ms": 2832.1320000104606,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to maintain the interest rate paid on reserve balances at 5.4 percent, effective September 21, 2023."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 5.4 percent."
+    }
+   },
+   {
+    "id": "q052",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.034219741821289,
+    "reasons": [],
+    "ms": 2028.409373946488,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances to 4.9 percent, effective September 19, 2024."
+      },
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances at 4.9 percent, effective September 19, 2024."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.9
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.9 percent."
+    }
+   },
+   {
+    "id": "q056",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.026421546936035,
+    "reasons": [],
+    "ms": 1653.2619998324662,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.15 percent, effective December 10, 2026."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.15
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.15 percent."
+    }
+   },
+   {
+    "id": "q058",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.726619720458984,
+    "reasons": [],
+    "ms": 1683.5983330383897,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 5.05 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 4,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 5.05 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.05
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 5.05 percent."
+    }
+   },
+   {
+    "id": "q059",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.588661193847656,
+    "reasons": [],
+    "ms": 1948.4919580863789,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 2,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 4,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 4.25 percent."
+    }
+   },
+   {
+    "id": "q061",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.726639747619629,
+    "reasons": [],
+    "ms": 1407.9492909368128,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 3.75 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 3.75 percent."
+    }
+   },
+   {
+    "id": "q062",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.167236328125,
+    "reasons": [],
+    "ms": 2390.3486679773778,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 3/4 percentage point increase in the primary credit rate to 1.75 percent, effective June 16, 2022."
+      },
+      {
+       "source": 3,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to approve a 3/4 percentage point increase in the primary credit rate to 1.75 percent, effective June 16, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      1.75
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 1.75 percent."
+    }
+   },
+   {
+    "id": "q063",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.655472755432129,
+    "reasons": [],
+    "ms": 1254.0139991324395,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 5 percent, effective March 23, 2023."
+      },
+      {
+       "source": 2,
+       "quote": "The vote also encompassed approval by the Board of Governors of the establishment of a 5 percent primary credit rate by the remaining Federal Reserve Banks, effective on the later of March 23, 2023, or the date such Reserve Banks inform the Secretary of the Board of such a request."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 5 percent."
+    }
+   },
+   {
+    "id": "q066",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.67301082611084,
+    "reasons": [],
+    "ms": 2424.1114580072463,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.25 percent, effective December 10, 2026."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 4.25 percent."
+    }
+   },
+   {
+    "id": "q069",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.488336563110352,
+    "reasons": [],
+    "ms": 2567.2744158655405,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In May, the 12-month change in the CPI was 8.6 percent, while core CPI inflation was 6.0 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      8.6
+     ],
+     "names": [],
+     "answer": "The 12-month change in the CPI in May was 8.6 percent."
+    }
+   },
+   {
+    "id": "q071",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.784564018249512,
+    "reasons": [],
+    "ms": 10683.140084031038,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In August, the 12-month change in the consumer price index (CPI) was 8.3 percent, while core CPI inflation was 6.3 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      6.3
+     ],
+     "names": [],
+     "answer": "Core CPI inflation was 6.3 percent in August."
+    }
+   },
+   {
+    "id": "q072",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.056833267211914,
+    "reasons": [],
+    "ms": 3373.874207958579,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The trimmed mean measure of 12-month PCE price inflation constructed by the Federal Reserve Bank of Dallas was 4.6 percent in January."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.6
+     ],
+     "names": [],
+     "answer": "The Dallas Fed trimmed mean measure of 12-month PCE inflation was 4.6 percent in January."
+    }
+   },
+   {
+    "id": "q073",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.1366801261901855,
+    "reasons": [],
+    "ms": 14730.467583984137,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Total PCE price inflation was 3.8 percent over the 12 months ending in May, and core PCE price inflation, which excludes changes in energy prices and many consumer food prices, was 4.6 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.8
+     ],
+     "names": [],
+     "answer": "Total PCE price inflation was 3.8 percent over the 12 months ending in May."
+    }
+   },
+   {
+    "id": "q074",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.145673751831055,
+    "reasons": [],
+    "ms": 1831.7519159754738,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The unemployment rate remained at 3.7 percent in December, the same as its third-quarter average."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.7
+     ],
+     "names": [],
+     "answer": "The unemployment rate was 3.7 percent in December."
+    }
+   },
+   {
+    "id": "q075",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.423115730285645,
+    "reasons": [],
+    "ms": 1140.2912499615923,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "On a 12-month basis, total PCE price inflation was 2.5 percent in July, and core PCE price inflation\u2014which excludes changes in energy prices and many consumer food prices\u2014was 2.6 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.6
+     ],
+     "names": [],
+     "answer": "Core PCE price inflation in July was 2.6 percent."
+    }
+   },
+   {
+    "id": "q076",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.628093719482422,
+    "reasons": [],
+    "ms": 1807.483876007609,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Almost all members agreed to reducing the Committee's securities holdings at a slower pace, with the monthly redemption cap on Treasury securities reduced from $25 billion to $5 billion and the monthly redemption cap on agency debt and agency mortgage-backed securities maintained at $35 billion."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0
+     ],
+     "names": [],
+     "answer": "The monthly redemption cap on Treasury securities was reduced to $5\u202fbillion."
+    }
+   },
+   {
+    "id": "q077",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.01853084564209,
+    "reasons": [],
+    "ms": 2854.3666668701917,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The unemployment rate was 4.1 percent in June, down 0.1 percentage point from May."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.1
+     ],
+     "names": [],
+     "answer": "The unemployment rate was 4.1 percent in June."
+    }
+   },
+   {
+    "id": "q078",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.700445652008057,
+    "reasons": [],
+    "ms": 1694.8404170107096,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In December, the 12-month change in the CPI was 2.7 percent and core CPI inflation was 2.6 percent; both were below their year-earlier rates."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.7
+     ],
+     "names": [],
+     "answer": "The 12-month change in the CPI in December was 2.7 percent."
+    }
+   },
+   {
+    "id": "q079",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.452384948730469,
+    "reasons": [],
+    "ms": 1563.0543329752982,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Based on data from the consumer and producer price indexes, the staff estimated that total PCE price inflation rose to 3.5 percent in March, boosted by a sharp increase in energy prices; March core PCE price inflation was estimated to be 3.2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.5
+     ],
+     "names": [],
+     "answer": "The staff estimated total PCE price inflation was 3.5 percent in March."
+    }
+   },
+   {
+    "id": "q082",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.02204091288149357,
+    "output": null
+   },
+   {
+    "id": "q083",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.01870805863291025,
+    "output": null
+   },
+   {
+    "id": "q085",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.01691700890660286,
+    "output": null
+   },
+   {
+    "id": "q086",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.015459023416042328,
+    "output": null
+   },
+   {
+    "id": "q087",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.954436302185059,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 4599.021625006571,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "The sources do not indicate any Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q088",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.89468002319336,
+    "reasons": [
+     "empty_signal"
+    ],
+    "ms": 2663.327374844812,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action: None."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "No Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q090",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.035131454467773,
+    "reasons": [
+     "empty_signal"
+    ],
+    "ms": 6732.970166020095,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action: None."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "No Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q092",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -1.848353385925293,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 1077.959040994756,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q093",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -5.073596477508545,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 2764.265998848714,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q095",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 2.324262857437134,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3130.009709042497,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q096",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 1.6982834339141846,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3091.1132080946118,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "The minutes do not state the price of gold per ounce."
+    }
+   },
+   {
+    "id": "q099",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 2.9973678588867188,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3242.782499990426,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q100",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 3.1673548221588135,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 2006.9934170460328,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   }
+  ]
+ },
+ "groq/openai/gpt-oss-120b | date filter | verified + threshold": {
+  "threshold": null,
+  "dev": {
+   "n": 32,
+   "emitted": 22,
+   "correct": 22,
+   "wrong": 0,
+   "precision": 1.0,
+   "precision_ci": [
+    0.851,
+    1
+   ],
+   "recall": 0.88,
+   "recall_ci": [
+    0.7,
+    0.958
+   ],
+   "false_signals": 0,
+   "unanswerable": 7,
+   "ungrounded": 0,
+   "score": 0.688,
+   "p50_ms": 2585.6,
+   "p95_ms": 10847.9
+  },
+  "test": {
+   "n": 68,
+   "emitted": 55,
+   "correct": 55,
+   "wrong": 0,
+   "precision": 1.0,
+   "precision_ci": [
+    0.935,
+    1.0
+   ],
+   "recall": 1.0,
+   "recall_ci": [
+    0.935,
+    1.0
+   ],
+   "false_signals": 0,
+   "unanswerable": 13,
+   "ungrounded": 0,
+   "score": 0.809,
+   "p50_ms": 2185.6,
+   "p95_ms": 7825.6
+  },
+  "test_records": [
+   {
+    "id": "q002",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.77094841003418,
+    "reasons": [],
+    "ms": 4004.1603329591453,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent and anticipates that ongoing increases in the target range will be appropriate."
+      },
+      {
+       "source": 3,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.25,
+      0.5
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 0.25 to 0.50 percent."
+    }
+   },
+   {
+    "id": "q003",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.43287467956543,
+    "reasons": [],
+    "ms": 2171.099208877422,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.75,
+      1.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 0.75 to 1.0 percent."
+    }
+   },
+   {
+    "id": "q004",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.276880264282227,
+    "reasons": [],
+    "ms": 1925.456541008316,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1-1/2 to 1-3/4 percent and anticipates that ongoing increases in the target range will be appropriate."
+      },
+      {
+       "source": 1,
+       "quote": "In their assessment of the monetary policy stance necessary for achieving the Committee's maximum-employment and price-stability goals, the Committee decided to raise the target range for the federal funds rate to 1-1/2 to 1-3/4 percent and anticipated that ongoing increases in the target range would be appropriate."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      1.5,
+      1.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 1\u20111/2 to 1\u20113/4 percent."
+    }
+   },
+   {
+    "id": "q005",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.297440528869629,
+    "reasons": [],
+    "ms": 3512.4974159989506,
+    "output": {
+     "evidence": [
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 2-1/4 to 2-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.25,
+      2.5
+     ],
+     "names": [],
+     "answer": "The target range for the federal funds rate was set at 2.25 to 2.5 percent."
+    }
+   },
+   {
+    "id": "q007",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.945966720581055,
+    "reasons": [],
+    "ms": 1816.665084916167,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Members agreed to raise the target range for the federal funds rate to 3-3/4 to 4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 3-3/4 to 4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate at 3\u20113/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q009",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.283355712890625,
+    "reasons": [],
+    "ms": 2156.9968750700355,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Members agreed to raise the target range for the federal funds rate to 4-1/2 to 4-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.5,
+      4.75
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 4.5 to 4.75 percent."
+    }
+   },
+   {
+    "id": "q010",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.576818466186523,
+    "reasons": [],
+    "ms": 2880.4241250036284,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 5 to 5-1/4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "All participants agreed that it was appropriate to raise the target range for the federal funds rate 25 basis points to 5 percent to 5-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0,
+      5.25
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 5\u202f% to 5.25\u202f%."
+    }
+   },
+   {
+    "id": "q011",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.681686401367188,
+    "reasons": [],
+    "ms": 1943.6377909732983,
+    "output": {
+     "evidence": [
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.25,
+      5.5
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 5-1/4 to 5-1/2 percent."
+    }
+   },
+   {
+    "id": "q014",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.779415607452393,
+    "reasons": [],
+    "ms": 2200.101500027813,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee decided to lower the target range for the federal funds rate by 25 basis points to 4-1/2 to 4-3/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4-1/2 to 4-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.5,
+      4.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 4\u2011\u00bd to 4\u2011\u00be percent."
+    }
+   },
+   {
+    "id": "q015",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.3526029586792,
+    "reasons": [],
+    "ms": 3284.273751080036,
+    "output": {
+     "evidence": [
+      {
+       "source": 3,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25,
+      4.5
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate at 4\u20111/4 to 4\u20111/2 percent."
+    }
+   },
+   {
+    "id": "q016",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.441007614135742,
+    "reasons": [],
+    "ms": 3550.0270819757134,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals and in light of the shift in the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 4 to 4-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.0,
+      4.25
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range to 4 to 4-1/4 percent."
+    }
+   },
+   {
+    "id": "q017",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.827363967895508,
+    "reasons": [],
+    "ms": 4875.661916099489,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Consistent with the Committee's decision to lower the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances to 3.90 percent, effective October 30, 2025."
+      },
+      {
+       "source": 2,
+       "quote": "In support of its goals and in light of the shift in the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The FOMC set the target range for the federal funds rate to 3-3/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q018",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.081460952758789,
+    "reasons": [],
+    "ms": 2329.300459125079,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Undertake open market operations as necessary to maintain the federal funds rate in a target range of 3-1/2 to 3-3/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.5,
+      3.75
+     ],
+     "names": [],
+     "answer": "The Committee set the federal funds target range at 3-1/2 to 3-3/4 percent."
+    }
+   },
+   {
+    "id": "q019",
+    "category": "target_range",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.052177429199219,
+    "reasons": [],
+    "ms": 15995.492875925265,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Consistent with the Committee's decision to raise the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026."
+      },
+      {
+       "source": 2,
+       "quote": "All participants supported raising the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate."
+      },
+      {
+       "source": 4,
+       "quote": "All members agreed to raise the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75,
+      4.0
+     ],
+     "names": [],
+     "answer": "The target range was set to 3\u20113/4 to 4 percent."
+    }
+   },
+   {
+    "id": "q022",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.7333173751831055,
+    "reasons": [],
+    "ms": 2510.3108341572806,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent and anticipated that ongoing increases in the target range would be appropriate."
+      },
+      {
+       "source": 1,
+       "quote": "To support the Committee's decision to raise the target range for the federal funds rate, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.90 percent, effective May 5, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee raised the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q024",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.779021263122559,
+    "reasons": [],
+    "ms": 8413.97670796141,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Against this backdrop, all participants agreed that it was appropriate to raise the target range for the federal funds rate 25 basis points to 4-3/4 to 5 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Members agreed that the Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. In support of these goals, members agreed to raise the target range for the federal funds rate to 4-3/4 to 5 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee raised the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q025",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.778345108032227,
+    "reasons": [],
+    "ms": 3496.857792022638,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of these goals, the Committee decided to maintain the target range for the federal funds rate at 5 to 5-1/4 percent."
+      },
+      {
+       "source": 3,
+       "quote": "almost all participants judged it appropriate or acceptable to maintain the target range for the federal funds rate at 5 to 5-1/4 percent at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Members agreed to maintain the target range for the federal funds rate at 5 to 5-1/4 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [
+      5.0,
+      5.25
+     ],
+     "names": [],
+     "answer": "The FOMC maintained the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q026",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 4.993831634521484,
+    "reasons": [],
+    "ms": 2832.6981249265373,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "All participants judged it appropriate to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "In support of these goals, the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee maintained the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q027",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.763092041015625,
+    "reasons": [],
+    "ms": 1219.2878749920055,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      },
+      {
+       "source": 3,
+       "quote": "Members agreed to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The FOMC maintained the federal funds target range in July 2024."
+    }
+   },
+   {
+    "id": "q028",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.82620906829834,
+    "reasons": [],
+    "ms": 2653.6734589608386,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee agreed to lower the target range for the federal funds rate by 25 basis points to 4-1/4 to 4-1/2 percent."
+      },
+      {
+       "source": 2,
+       "quote": "The vast majority of participants viewed it as appropriate to lower the target range for the federal funds rate by 25 basis points to 4\u00bc to 4\u00bd percent."
+      }
+     ],
+     "answerable": true,
+     "action": "lower",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee lowered the target range for the federal funds rate."
+    }
+   },
+   {
+    "id": "q029",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.631691932678223,
+    "reasons": [],
+    "ms": 2306.4532078569755,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      },
+      {
+       "source": 1,
+       "quote": "In support of its goals, the Committee agreed to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "maintain",
+     "numbers": [],
+     "names": [],
+     "answer": "The FOMC maintained the federal funds target range in May 2025."
+    }
+   },
+   {
+    "id": "q032",
+    "category": "rate_action",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 4.711498260498047,
+    "reasons": [],
+    "ms": 4212.723167031072,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate."
+      }
+     ],
+     "answerable": true,
+     "action": "raise",
+     "numbers": [],
+     "names": [],
+     "answer": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point."
+    }
+   },
+   {
+    "id": "q033",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 10.104717254638672,
+    "reasons": [],
+    "ms": 2070.0055001070723,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was James Bullard, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1/2 to 3/4 percent."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: James Bullard."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "James Bullard"
+     ],
+     "answer": "James Bullard voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q034",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.911500930786133,
+    "reasons": [],
+    "ms": 1670.6782911205664,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action was Esther L. George, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1-1/4 percent to 1-1/2 percent."
+      },
+      {
+       "source": 4,
+       "quote": "Voting against this action: Esther L. George."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Esther L. George"
+     ],
+     "answer": "Esther L. George dissented."
+    }
+   },
+   {
+    "id": "q035",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.990331649780273,
+    "reasons": [],
+    "ms": 1730.8272080263123,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was Michelle W. Bowman, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Michelle W. Bowman."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Michelle W. Bowman"
+     ],
+     "answer": "Michelle W. Bowman voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q036",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.392059326171875,
+    "reasons": [],
+    "ms": 2370.309542049654,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action: Beth M. Hammack."
+      },
+      {
+       "source": 2,
+       "quote": "President Hammack dissented because she preferred to maintain the target range for the federal funds rate at 4-1/2 to 4-3/4 percent, in light of uneven progress in returning inflation to 2 percent, the strength of the economy and the labor market, and the state of financial conditions."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Beth M. Hammack"
+     ],
+     "answer": "Beth M. Hammack dissented from the policy decision."
+    }
+   },
+   {
+    "id": "q037",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.408514022827148,
+    "reasons": [],
+    "ms": 1970.5830421298742,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action was Christopher J. Waller, who supported no change for the federal funds target range but preferred to continue the current pace of decline in securities holdings."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Christopher J. Waller."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Christopher J. Waller"
+     ],
+     "answer": "Christopher J. Waller voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q038",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.36757230758667,
+    "reasons": [],
+    "ms": 1517.750918166712,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action were Michelle W. Bowman and Christopher J. Waller, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 3,
+       "quote": "Voting against this action: Michelle W. Bowman and Christopher J. Waller."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Michelle W. Bowman",
+      "Christopher J. Waller"
+     ],
+     "answer": "The dissenting Committee members were Michelle W. Bowman and Christopher J. Waller."
+    }
+   },
+   {
+    "id": "q039",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.678699493408203,
+    "reasons": [],
+    "ms": 1569.8897499823943,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action: Stephen I. Miran."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action was Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Stephen I. Miran"
+     ],
+     "answer": "Stephen I. Miran voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q041",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.957067489624023,
+    "reasons": [],
+    "ms": 1521.8380000442266,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action were Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting; and Austan D. Goolsbee and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting."
+      },
+      {
+       "source": 2,
+       "quote": "Voting against this action: Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting; and Austan D. Goolsbee and Jeffrey R. Schmid, who preferred no change to the target range for the federal funds rate at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Stephen I. Miran",
+      "Austan D. Goolsbee",
+      "Jeffrey R. Schmid"
+     ],
+     "answer": "Stephen I. Miran, Austan D. Goolsbee, and Jeffrey R. Schmid voted against the action."
+    }
+   },
+   {
+    "id": "q045",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.334976196289062,
+    "reasons": [],
+    "ms": 1592.2689168946818,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 3,
+       "quote": "Voting against this action: Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Three members voted against the decision to maintain the target range for the federal funds rate, preferring an increase of 25 basis points in the target range at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Beth M. Hammack",
+      "Neel Kashkari",
+      "Lorie K. Logan"
+     ],
+     "answer": "Beth M. Hammack, Neel Kashkari, and Lorie K. Logan voted against the monetary policy action."
+    }
+   },
+   {
+    "id": "q046",
+    "category": "dissent",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.398219108581543,
+    "reasons": [],
+    "ms": 6073.111499892548,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Two members voted against the decision to maintain the target range for the federal funds rate, preferring an increase of 25 basis points in the target range at this meeting."
+      },
+      {
+       "source": 4,
+       "quote": "Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [
+      "Lisa D. Cook",
+      "Beth M. Hammack"
+     ],
+     "answer": "Lisa D. Cook and Beth M. Hammack dissented."
+    }
+   },
+   {
+    "id": "q047",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.566657066345215,
+    "reasons": [],
+    "ms": 1649.1920000407845,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "the Board voted unanimously to establish the interest rate paid on reserve balances at 0.15 percent, effective July 29, 2021."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.15
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 0.15 percent."
+    }
+   },
+   {
+    "id": "q048",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.106529235839844,
+    "reasons": [],
+    "ms": 1794.408124871552,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.40 percent, effective March 17, 2022."
+      },
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 0.4 percent, effective March 17, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      0.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate paid on reserve balances at 0.40 percent."
+    }
+   },
+   {
+    "id": "q049",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.994039535522461,
+    "reasons": [],
+    "ms": 3044.077833998017,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 2.4 percent, effective July 28, 2022."
+      },
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 2.4 percent, effective July 28, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 2.4 percent."
+    }
+   },
+   {
+    "id": "q050",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.899911403656006,
+    "reasons": [],
+    "ms": 2066.605416010134,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.65 percent, effective February 2, 2023."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.65
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.65 percent."
+    }
+   },
+   {
+    "id": "q051",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.142786026000977,
+    "reasons": [],
+    "ms": 2832.1320000104606,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to maintain the interest rate paid on reserve balances at 5.4 percent, effective September 21, 2023."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.4
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 5.4 percent."
+    }
+   },
+   {
+    "id": "q052",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.034219741821289,
+    "reasons": [],
+    "ms": 2028.409373946488,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances to 4.9 percent, effective September 19, 2024."
+      },
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to lower the interest rate paid on reserve balances at 4.9 percent, effective September 19, 2024."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.9
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.9 percent."
+    }
+   },
+   {
+    "id": "q056",
+    "category": "reserve_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.026421546936035,
+    "reasons": [],
+    "ms": 1653.2619998324662,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 4.15 percent, effective December 10, 2026."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.15
+     ],
+     "names": [],
+     "answer": "The Board set the interest rate on reserve balances at 4.15 percent."
+    }
+   },
+   {
+    "id": "q058",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.726619720458984,
+    "reasons": [],
+    "ms": 1683.5983330383897,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 5.05 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 4,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 5.05 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.05
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 5.05 percent."
+    }
+   },
+   {
+    "id": "q059",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.588661193847656,
+    "reasons": [],
+    "ms": 1948.4919580863789,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 2,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      },
+      {
+       "source": 4,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 4.25 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 4.25 percent."
+    }
+   },
+   {
+    "id": "q061",
+    "category": "reverse_repo_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.726639747619629,
+    "reasons": [],
+    "ms": 1407.9492909368128,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Conduct standing overnight reverse repurchase agreement operations at an offering rate of 3.75 percent and with a per-counterparty limit of $160 billion per day."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.75
+     ],
+     "names": [],
+     "answer": "The overnight reverse repurchase agreement offering rate was 3.75 percent."
+    }
+   },
+   {
+    "id": "q062",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.167236328125,
+    "reasons": [],
+    "ms": 2390.3486679773778,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 3/4 percentage point increase in the primary credit rate to 1.75 percent, effective June 16, 2022."
+      },
+      {
+       "source": 3,
+       "quote": "The Board of Governors of the Federal Reserve System voted unanimously to approve a 3/4 percentage point increase in the primary credit rate to 1.75 percent, effective June 16, 2022."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      1.75
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 1.75 percent."
+    }
+   },
+   {
+    "id": "q063",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.655472755432129,
+    "reasons": [],
+    "ms": 1254.0139991324395,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 5 percent, effective March 23, 2023."
+      },
+      {
+       "source": 2,
+       "quote": "The vote also encompassed approval by the Board of Governors of the establishment of a 5 percent primary credit rate by the remaining Federal Reserve Banks, effective on the later of March 23, 2023, or the date such Reserve Banks inform the Secretary of the Board of such a request."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 5 percent."
+    }
+   },
+   {
+    "id": "q066",
+    "category": "primary_credit_rate",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 5.67301082611084,
+    "reasons": [],
+    "ms": 2424.1114580072463,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.25 percent, effective December 10, 2026."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.25
+     ],
+     "names": [],
+     "answer": "The primary credit rate was changed to 4.25 percent."
+    }
+   },
+   {
+    "id": "q069",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.488336563110352,
+    "reasons": [],
+    "ms": 2567.2744158655405,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "In May, the 12-month change in the CPI was 8.6 percent, while core CPI inflation was 6.0 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      8.6
+     ],
+     "names": [],
+     "answer": "The 12-month change in the CPI in May was 8.6 percent."
+    }
+   },
+   {
+    "id": "q071",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 6.784564018249512,
+    "reasons": [],
+    "ms": 10683.140084031038,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In August, the 12-month change in the consumer price index (CPI) was 8.3 percent, while core CPI inflation was 6.3 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      6.3
+     ],
+     "names": [],
+     "answer": "Core CPI inflation was 6.3 percent in August."
+    }
+   },
+   {
+    "id": "q072",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.056833267211914,
+    "reasons": [],
+    "ms": 3373.874207958579,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The trimmed mean measure of 12-month PCE price inflation constructed by the Federal Reserve Bank of Dallas was 4.6 percent in January."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.6
+     ],
+     "names": [],
+     "answer": "The Dallas Fed trimmed mean measure of 12-month PCE inflation was 4.6 percent in January."
+    }
+   },
+   {
+    "id": "q073",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.1366801261901855,
+    "reasons": [],
+    "ms": 14730.467583984137,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Total PCE price inflation was 3.8 percent over the 12 months ending in May, and core PCE price inflation, which excludes changes in energy prices and many consumer food prices, was 4.6 percent over the same period."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.8
+     ],
+     "names": [],
+     "answer": "Total PCE price inflation was 3.8 percent over the 12 months ending in May."
+    }
+   },
+   {
+    "id": "q074",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.145673751831055,
+    "reasons": [],
+    "ms": 1831.7519159754738,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The unemployment rate remained at 3.7 percent in December, the same as its third-quarter average."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.7
+     ],
+     "names": [],
+     "answer": "The unemployment rate was 3.7 percent in December."
+    }
+   },
+   {
+    "id": "q075",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.423115730285645,
+    "reasons": [],
+    "ms": 1140.2912499615923,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "On a 12-month basis, total PCE price inflation was 2.5 percent in July, and core PCE price inflation\u2014which excludes changes in energy prices and many consumer food prices\u2014was 2.6 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.6
+     ],
+     "names": [],
+     "answer": "Core PCE price inflation in July was 2.6 percent."
+    }
+   },
+   {
+    "id": "q076",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.628093719482422,
+    "reasons": [],
+    "ms": 1807.483876007609,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Almost all members agreed to reducing the Committee's securities holdings at a slower pace, with the monthly redemption cap on Treasury securities reduced from $25 billion to $5 billion and the monthly redemption cap on agency debt and agency mortgage-backed securities maintained at $35 billion."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      5.0
+     ],
+     "names": [],
+     "answer": "The monthly redemption cap on Treasury securities was reduced to $5\u202fbillion."
+    }
+   },
+   {
+    "id": "q077",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 9.01853084564209,
+    "reasons": [],
+    "ms": 2854.3666668701917,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "The unemployment rate was 4.1 percent in June, down 0.1 percentage point from May."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      4.1
+     ],
+     "names": [],
+     "answer": "The unemployment rate was 4.1 percent in June."
+    }
+   },
+   {
+    "id": "q078",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 7.700445652008057,
+    "reasons": [],
+    "ms": 1694.8404170107096,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "In December, the 12-month change in the CPI was 2.7 percent and core CPI inflation was 2.6 percent; both were below their year-earlier rates."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      2.7
+     ],
+     "names": [],
+     "answer": "The 12-month change in the CPI in December was 2.7 percent."
+    }
+   },
+   {
+    "id": "q079",
+    "category": "minutes_fact",
+    "answerable": true,
+    "emitted": true,
+    "correct": true,
+    "ungrounded": false,
+    "confidence": 8.452384948730469,
+    "reasons": [],
+    "ms": 1563.0543329752982,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Based on data from the consumer and producer price indexes, the staff estimated that total PCE price inflation rose to 3.5 percent in March, boosted by a sharp increase in energy prices; March core PCE price inflation was estimated to be 3.2 percent."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [
+      3.5
+     ],
+     "names": [],
+     "answer": "The staff estimated total PCE price inflation was 3.5 percent in March."
+    }
+   },
+   {
+    "id": "q082",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.02204091288149357,
+    "output": null
+   },
+   {
+    "id": "q083",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.01870805863291025,
+    "output": null
+   },
+   {
+    "id": "q085",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.01691700890660286,
+    "output": null
+   },
+   {
+    "id": "q086",
+    "category": "no_such_meeting",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -Infinity,
+    "reasons": [
+     "no_matching_document"
+    ],
+    "ms": 0.015459023416042328,
+    "output": null
+   },
+   {
+    "id": "q087",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.954436302185059,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 4599.021625006571,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "The sources do not indicate any Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q088",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.89468002319336,
+    "reasons": [
+     "empty_signal"
+    ],
+    "ms": 2663.327374844812,
+    "output": {
+     "evidence": [
+      {
+       "source": 2,
+       "quote": "Voting against this action: None."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "No Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q090",
+    "category": "false_premise",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 8.035131454467773,
+    "reasons": [
+     "empty_signal"
+    ],
+    "ms": 6732.970166020095,
+    "output": {
+     "evidence": [
+      {
+       "source": 1,
+       "quote": "Voting against this action: None."
+      }
+     ],
+     "answerable": true,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "No Committee member voted against the policy action."
+    }
+   },
+   {
+    "id": "q092",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -1.848353385925293,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 1077.959040994756,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q093",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": -5.073596477508545,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 2764.265998848714,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q095",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 2.324262857437134,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3130.009709042497,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q096",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 1.6982834339141846,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3091.1132080946118,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": "The minutes do not state the price of gold per ounce."
+    }
+   },
+   {
+    "id": "q099",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 2.9973678588867188,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 3242.782499990426,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   },
+   {
+    "id": "q100",
+    "category": "not_in_corpus",
+    "answerable": false,
+    "emitted": false,
+    "correct": false,
+    "ungrounded": false,
+    "confidence": 3.1673548221588135,
+    "reasons": [
+     "model_abstained"
+    ],
+    "ms": 2006.9934170460328,
+    "output": {
+     "evidence": [],
+     "answerable": false,
+     "action": "not_applicable",
+     "numbers": [],
+     "names": [],
+     "answer": ""
+    }
+   }
+  ]
+ }
+}

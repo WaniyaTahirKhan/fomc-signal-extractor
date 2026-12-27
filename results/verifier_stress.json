@@ -1,0 +1,38 @@
+{
+ "clean (should be accepted)": {
+  "accepted": 80,
+  "n": 80
+ },
+ "quote: one word dropped": {
+  "accepted": 0,
+  "n": 80
+ },
+ "number: off by 0.1": {
+  "accepted": 0,
+  "n": 54
+ },
+ "number: off by 0.25": {
+  "accepted": 0,
+  "n": 54
+ },
+ "number and quote both altered": {
+  "accepted": 0,
+  "n": 54
+ },
+ "real quote, wrong meeting": {
+  "accepted": 0,
+  "n": 80
+ },
+ "action: flipped": {
+  "accepted": 0,
+  "n": 12
+ },
+ "name: person not in quote": {
+  "accepted": 0,
+  "n": 14
+ },
+ "real quote, wrong attribute": {
+  "accepted": 0,
+  "n": 10
+ }
+}
